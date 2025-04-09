@@ -4,7 +4,7 @@
 
 _Adobe docs on _[_Raster Files_](https://www.adobe.com/creativecloud/file-types/image/raster.html)_ and _[_Vector Files_](https://www.adobe.com/creativecloud/file-types/image/vector.html)_ in the associated links._
 
-![image.png](uploads/853151f8516db7b930da0352d76ca3c8/image.png){width="449" height="219"}\
+![image](https://github.com/user-attachments/assets/e41ce154-7f87-42b8-9ca1-7dbc3ec3e315)<br />
 (Image [source](https://filecamp.com/blog/vector-vs-bitmap-images-explained/))
 
 <table>
@@ -173,7 +173,3 @@ _Vector files tend to be more suitable for graphics rather than photographs._\
 
 * Website icons and logos: Designers often use SVGs to display website icons like buttons, as well as company logos.
 * Infographics and illustrations: Thanks to the use of XML within SVG files, search engines like Google can read text-heavy charts and graphs, which can help with search engine optimization.
-
-
-# Credits
-**Authors**: Maureen Murphy
